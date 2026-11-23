@@ -1,0 +1,20 @@
+{
+    "name": "student/lab13-product-catalog",
+    "description": "Лабораторная работа 13: CRUD-приложение, маршрутизация и шаблоны (вариант 3 «Магазин»)",
+    "type": "project",
+    "require": {
+        "php": "^8.4",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "check": [
+            "@php -l public/index.php",
+            "@php tests/run.php"
+        ]
+    }
+}
